@@ -1,6 +1,6 @@
 {
   "name": "@eightmedia/sanity-plugin-osm-input",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Sanity Studio geopoint input with OpenStreetMap tiles and place search",
   "license": "MIT",
   "type": "module",
@@ -66,11 +66,19 @@
     "@types/react": "^19.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "6.24.0",
+    "sanity": "6.28.2",
     "styled-components": "^6.6.0",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
-    "vitest": "^3.2.7"
+    "vitest": "^4.1.12"
   },
-  "packageManager": "pnpm@10.13.1"
+  "packageManager": "pnpm@10.13.1",
+  "pnpm": {
+    "overrides": {
+      "esbuild": "^0.28.1",
+      "js-yaml@^3": "^3.15.2",
+      "minimatch@^10": "^11.0.8",
+      "smol-toml": "^1.9.0"
+    }
+  }
 }
