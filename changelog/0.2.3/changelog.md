@@ -11,6 +11,8 @@
   `undici`, `dompurify`, `css-what` and `source-map-js`.
 - Security: pnpm overrides for `esbuild`, `js-yaml`, `minimatch` and
   `smol-toml`, which upstream packages still pin to vulnerable versions.
+- CI: pull requests are now also scanned for secrets (Betterleaks) and insecure
+  code (Semgrep).
 
 ## Why
 
