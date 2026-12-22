@@ -7,6 +7,15 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Each meaningful change bumps the version in `package.json` and adds a matching
 section below.
 
+## [0.2.3] - 2026-12-22
+
+### Security
+
+- Cleared all open audit findings in the Studio playground and test tooling:
+  `sanity` 6.28.2, `vitest` 4.1.12, a refreshed lockfile, and pnpm overrides for
+  `esbuild`, `js-yaml`, `minimatch` and `smol-toml`. The published package is
+  unaffected: its only runtime dependency is `leaflet`.
+
 ## [0.2.2] - 2026-11-18
 
 ### Changed
